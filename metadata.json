@@ -1,0 +1,6 @@
+{
+  "name": "FinTrack",
+  "description": "Personal expense tracker and financial analytics application with budgeting and transactions history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
